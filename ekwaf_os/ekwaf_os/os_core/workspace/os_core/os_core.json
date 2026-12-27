@@ -1,0 +1,85 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"os_axis\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"OS Axis\",\"col\":3}},{\"id\":\"os_contact\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"OS Contact\",\"col\":3}},{\"id\":\"os_cycle\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"OS Cycle\",\"col\":3}},{\"id\":\"os_goal\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"OS Goal\",\"col\":3}},{\"id\":\"os_task\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Open Inbound Tasks\",\"col\":3}},{\"id\":\"os_deal\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"OS Deal\",\"col\":3}},{\"id\":\"os_ledger_entry\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"OS Ledger Entry\",\"col\":3}}]",
+ "creation": "2026-12-27 15:34:17.512000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "grid",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "OS Core",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2026-12-27 15:34:17.512000",
+ "modified_by": "Administrator",
+ "module": "OS Core",
+ "name": "OS Core",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "OS Axis",
+   "link_to": "OS Axis",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "OS Contact",
+   "link_to": "OS Contact",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "OS Cycle",
+   "link_to": "OS Cycle",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "OS Goal",
+   "link_to": "OS Goal",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Open Inbound Tasks",
+   "link_to": "OS Task",
+   "stats_filter": "[[\"OS Task\",\"status\",\"=\",\"Open\"],[\"OS Task\",\"task_type\",\"=\",\"Inbound\"]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "OS Deal",
+   "link_to": "OS Deal",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "OS Ledger Entry",
+   "link_to": "OS Ledger Entry",
+   "type": "DocType"
+  }
+ ],
+ "standard": 1,
+ "title": "OS Core",
+ "type": "Workspace"
+}

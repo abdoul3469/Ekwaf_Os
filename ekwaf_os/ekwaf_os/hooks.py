@@ -4,6 +4,7 @@ app_publisher = "Abdoul"
 app_description = "Multi-axis business operating system"
 app_email = "abdoul@ekwaf.com"
 app_license = "mit"
+fixtures = [{"dt": "OS Axis"}]
 
 # Apps
 # ------------------

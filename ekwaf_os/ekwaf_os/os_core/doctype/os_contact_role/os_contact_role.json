@@ -1,0 +1,37 @@
+{
+ "actions": [],
+ "creation": "2026-12-27 15:13:19.635000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "axis",
+  "role"
+ ],
+ "fields": [
+  {
+   "fieldname": "axis",
+   "fieldtype": "Link",
+   "label": "Axis",
+   "options": "OS Axis",
+   "reqd": 1
+  },
+  {
+   "fieldname": "role",
+   "fieldtype": "Select",
+   "label": "Role",
+   "options": "Buyer\nSupplier\nSeller\nCustomer\nFriend\nFamily\nStaff",
+   "reqd": 1
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-27 15:13:19.635000",
+ "modified_by": "Administrator",
+ "module": "OS Core",
+ "name": "OS Contact Role",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

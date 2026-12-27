@@ -1,0 +1,47 @@
+[
+ {
+  "axis_name": "Trade",
+  "description": null,
+  "docstatus": 0,
+  "doctype": "OS Axis",
+  "is_active": 1,
+  "modified": "2026-12-27 20:40:32.243177",
+  "name": "Trade"
+ },
+ {
+  "axis_name": "Tigiya",
+  "description": null,
+  "docstatus": 0,
+  "doctype": "OS Axis",
+  "is_active": 1,
+  "modified": "2026-12-27 20:40:32.550546",
+  "name": "Tigiya"
+ },
+ {
+  "axis_name": "Tenga",
+  "description": null,
+  "docstatus": 0,
+  "doctype": "OS Axis",
+  "is_active": 1,
+  "modified": "2026-12-27 20:40:32.552604",
+  "name": "Tenga"
+ },
+ {
+  "axis_name": "Financials",
+  "description": null,
+  "docstatus": 0,
+  "doctype": "OS Axis",
+  "is_active": 1,
+  "modified": "2026-12-27 20:40:32.557609",
+  "name": "Financials"
+ },
+ {
+  "axis_name": "Personal",
+  "description": null,
+  "docstatus": 0,
+  "doctype": "OS Axis",
+  "is_active": 1,
+  "modified": "2026-12-27 20:40:32.559186",
+  "name": "Personal"
+ }
+]
