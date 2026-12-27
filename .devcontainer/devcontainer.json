@@ -1,0 +1,17 @@
+{
+  "name": "Ekwaf OS (Frappe v16)",
+  "dockerComposeFile": "./docker-compose.yml",
+  "service": "frappe",
+  "workspaceFolder": "/workspaces/Ekwaf_Os",
+  "remoteUser": "frappe",
+  "forwardPorts": [8000, 9000],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "charliermarsh.ruff",
+        "vue.volar"
+      ]
+    }
+  }
+}
